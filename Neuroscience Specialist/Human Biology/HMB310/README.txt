@@ -1,0 +1,1 @@
+A scientific poster analyzing gene expression changes in RA-treated SH-SY5Y cells using RNA-seq and RT-qPCR.

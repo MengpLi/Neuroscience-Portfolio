@@ -1,0 +1,1 @@
+A paper that attempts to use the minimal mind theory to complement, support, and constrain the extended mind theory.
